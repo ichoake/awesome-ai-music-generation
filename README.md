@@ -40,6 +40,8 @@ This list aims to be a comprehensive hub for enthusiasts, researchers, and profe
 - [**MuseTree**](https://github.com/stevenwaterman/musetree): AI music generation for the real world. 🎵🌍 (215 stars)
 - [**VampNET**](https://github.com/hugofloresgarcia/vampnet): Music generation with masked transformers! 🎶🦇 (204 stars)
 
+- [**StoreScore**](https://github.com/office212/storescore): Royalty-free store background music generated on-device, real maqamat and Hasidic styles, Android/desktop/web, MIT. 🎵
+
 ## Articles & Blogs
 
 - [Simple and Controllable Music Generation](https://arxiv.org/abs/2306.05284): A single Language Model (LM) called MusicGen that operates over compressed discrete music representation, allowing better control over the generated output. Music samples, code, and models are available at the provided link.
